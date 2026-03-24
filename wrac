@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Vinloychy</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+            text-align: center;
+        }
+
+        header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 40px 20px;
+        }
+
+        nav {
+            background-color: #333;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        section {
+            padding: 40px 20px;
+        }
+
+        img {
+            max-width: 300px;
+            border-radius: 10px;
+        }
+
+        footer {
+            background-color: #222;
+            color: white;
+            padding: 15px;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Welcome to Vinloychy</h1>
+    <p>Your simple website is ready!</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Gallery</a>
+    <a href="#">Contact</a>
+</nav>
+
+<section>
+    <h2>About Vinloychy</h2>
+    <p>This is a simple website named Vinloychy. You can add text, images, or links here.</p>
+    <img src="https://via.placeholder.com/300" alt="Vinloychy Image">
+</section>
+
+<section>
+    <h2>Gallery</h2>
+    <p>Show your pictures or products here!</p>
+    <img src="https://via.placeholder.com/150" alt="Gallery Image 1">
+    <img src="https://via.placeholder.com/150" alt="Gallery Image 2">
+    <img src="https://via.placeholder.com/150" alt="Gallery Image 3">
+</section>
+
+<footer>
+    <p>© 2026 Vinloychy. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
